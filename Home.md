@@ -1,1 +1,1 @@
-Welcome to the TowerDefenceSimulator wiki!
+Проект TowerDefenceSimulator был сделан в общей сложности за ~40 часов.
